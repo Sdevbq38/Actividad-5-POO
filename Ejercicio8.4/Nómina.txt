@@ -1,0 +1,23 @@
+Nombre = Santiago
+Apellidos = García
+Cargo = Directivo
+Género = Masculino
+Salario por día = $150000.00
+Días trabajados = 30
+Otros ingresos = $500000.00
+Pagos salud = $180000.00
+Aportes pensiones = $180000.00
+Salario mensual = $4640000.00
+--------------------------------
+Nombre = Alejandro
+Apellidos = Martinez
+Cargo = Operativo
+Género = Masculino
+Salario por día = $80000.00
+Días trabajados = 28
+Otros ingresos = $200000.00
+Pagos salud = $89600.00
+Aportes pensiones = $89600.00
+Salario mensual = $2260800.00
+--------------------------------
+Total nómina = $6900800.00
